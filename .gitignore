@@ -1,0 +1,22 @@
+# Signier-Schlüssel und Passwörter – niemals ins Repo
+keystore/
+*.jks
+keystore.properties
+local.properties
+
+# Werkzeuge (JDK, SDK, Gradle) und Downloads – liegen nur lokal
+tools/jdk-*/
+tools/sdk/
+tools/gradle-*/
+tools/gradle-home/
+downloads/
+
+# Build-Ausgaben
+build/
+.gradle/
+*.apk
+.kotlin/
+
+# Screenshots (groß, liegen lokal in previews/)
+previews/
+tools/*.zip
